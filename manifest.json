@@ -1,86 +1,86 @@
 {
-    "schemaVersion":  1,
-    "version":  "2026.08.06.59",
-    "languages":  {
-                      "ESP":  {
-                                  "files":  {
-                                                "translations.json":  {
-                                                                          "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations.json",
-                                                                          "sha256":  "dc790b8dcabefe4707ec79a1ca5b22a7a5a518e7d2471e7af3a99dc9e91a4318"
-                                                                      },
-                                                "translations_skills.json":  {
-                                                                                 "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_skills.json",
-                                                                                 "sha256":  "90469ed3f4826e0e1f4c0fc73ce694c113a431b920b57d22f8d893902be04cdd"
-                                                                             },
-                                                "translations_quests.json":  {
-                                                                                 "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_quests.json",
-                                                                                 "sha256":  "6c00a40bb41bdae7a5b6a0aecf16a1c719f40c4dc24e6ac062db2cd143635505"
-                                                                             },
-                                                "translations_items.json":  {
-                                                                                "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_items.json",
-                                                                                "sha256":  "70831b5abd5f5027607a1d67d1b0c57324d00ab9a1eff0eac7cb88a3c869497a"
-                                                                            },
-                                                "translations_menu.json":  {
-                                                                               "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_menu.json",
-                                                                               "sha256":  "fd3c48c989f8c9ce2d977e6aee904da4d3818bb0b8075aacc983e868dd4f8c53"
-                                                                           },
-                                                "translations_overhead.json":  {
-                                                                                   "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_overhead.json",
-                                                                                   "sha256":  "af56f169b246e22c54e615af205667e9c6e155290a49a1ea5b73a196fb836c75"
-                                                                               },
-                                                "translations_game_message.json":  {
-                                                                                       "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_game_message.json",
-                                                                                       "sha256":  "e83b000e1a103c9151e5dd206cd8ec02999b9b0ef84d0b83f0436da026b6ed1c"
-                                                                                   },
-                                                "translations_welcome.json":  {
-                                                                                  "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_welcome.json",
-                                                                                  "sha256":  "e7ed97beee6a39169f0650527a0cb3e680ebb47dbd2adbc5b19cb506142e1035"
-                                                                              },
-                                                "translations_settings.json":  {
-                                                                                   "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/ESP/translations_settings.json",
-                                                                                   "sha256":  "74705cbcf1ec600a43432e133b97dfd89debcd545c65e16530e0c06553c252f7"
-                                                                               }
-                                            }
-                              },
-                      "pt-BR":  {
-                                    "files":  {
-                                                  "translations.json":  {
-                                                                            "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations.json",
-                                                                            "sha256":  "34dfc68bb6fdc23c75b74f0871749074d55d2fad7296a8a477a0fc7718002570"
-                                                                        },
-                                                  "translations_skills.json":  {
-                                                                                   "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_skills.json",
-                                                                                   "sha256":  "6ba2e338fee5b2f8f9ed54101492dc65b845b2705e758522207098f26239b26d"
-                                                                               },
-                                                  "translations_quests.json":  {
-                                                                                   "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_quests.json",
-                                                                                   "sha256":  "4d06704d6459e9fb34a30880ff33394502517e813cd23dd3ff7756f53d068281"
-                                                                               },
-                                                  "translations_items.json":  {
-                                                                                  "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_items.json",
-                                                                                  "sha256":  "cbb3a4d8eea216f7ed2d6665e62a8a202aeaf5c5a50a85c0773b64606136c25e"
-                                                                              },
-                                                  "translations_menu.json":  {
-                                                                                 "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_menu.json",
-                                                                                 "sha256":  "7cd62350a93010e7ce2089745b7868f907117a2b6fddd0f6a948e72d246bbe4d"
-                                                                             },
-                                                  "translations_overhead.json":  {
-                                                                                     "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_overhead.json",
-                                                                                     "sha256":  "c0f5c04e2232c5f5c75b0c420d552b9d3bd4ad4ab3965aeaf53056729eb8389f"
-                                                                                 },
-                                                  "translations_game_message.json":  {
-                                                                                         "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_game_message.json",
-                                                                                         "sha256":  "e3f9419532ef94e57fd3b008d4bdf53adc64f53e1c702f077d3f078b1ea18163"
-                                                                                     },
-                                                  "translations_welcome.json":  {
-                                                                                    "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_welcome.json",
-                                                                                    "sha256":  "7c4cef40a38bdd37cbd12f267bbe860382c73463e9bcc1d86e36a883b849687c"
-                                                                                },
-                                                  "translations_settings.json":  {
-                                                                                     "url":  "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/55660902fd9e38c865b809339d0bff515eeb2473/pt-BR/translations_settings.json",
-                                                                                     "sha256":  "4bcff7c0424b4e7ed732c1520c3f8f3f5b0d042258979af34b375350107284e7"
-                                                                                 }
-                                              }
-                                }
-                  }
+  "schemaVersion": 1,
+  "version": "2026.08.06.60",
+  "languages": {
+    "ESP": {
+      "files": {
+        "translations.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations.json",
+          "sha256": "599c880c3f4a0af43de8a45b7f4236dcd7313f61d97afd2680cbc067e5a48713"
+        },
+        "translations_skills.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_skills.json",
+          "sha256": "000f6ec3b9b5e01d11e2ebfcfe2b5f525503fda99837600fa6785c0f2b5411a1"
+        },
+        "translations_quests.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_quests.json",
+          "sha256": "7b34fe7b8c950a58106a2c7660b769ec3b88a2de885514ed578c7d8effa2cc9d"
+        },
+        "translations_items.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_items.json",
+          "sha256": "5f87372298cf6e18ab701e3502180c45971e6c4d2a4c2d0e592f4fa3660e1cc2"
+        },
+        "translations_menu.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_menu.json",
+          "sha256": "97173f71688270d016115bb3463fd1ebf2cdfac90c447def5f9e0356fb776371"
+        },
+        "translations_overhead.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_overhead.json",
+          "sha256": "f6eb2630b9e5fe3912383f801072563e754e90282ca7281cb7ec9f0d699e9964"
+        },
+        "translations_game_message.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_game_message.json",
+          "sha256": "45553706e24c91f29682c9c4fe3988fb225288f800dfdf542db20d119a89dea7"
+        },
+        "translations_welcome.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_welcome.json",
+          "sha256": "b4428ceb22c88e46a76cb2d37d06d451c02fe06b1c43bf1e1c2cb2aac5f0e966"
+        },
+        "translations_settings.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/ESP/translations_settings.json",
+          "sha256": "28140118c4a40abbb9086d13f937c052874b899ea744e207ca7ef5f0e6f97ff3"
+        }
+      }
+    },
+    "pt-BR": {
+      "files": {
+        "translations.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations.json",
+          "sha256": "34dfc68bb6fdc23c75b74f0871749074d55d2fad7296a8a477a0fc7718002570"
+        },
+        "translations_skills.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_skills.json",
+          "sha256": "6ba2e338fee5b2f8f9ed54101492dc65b845b2705e758522207098f26239b26d"
+        },
+        "translations_quests.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_quests.json",
+          "sha256": "4d06704d6459e9fb34a30880ff33394502517e813cd23dd3ff7756f53d068281"
+        },
+        "translations_items.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_items.json",
+          "sha256": "cbb3a4d8eea216f7ed2d6665e62a8a202aeaf5c5a50a85c0773b64606136c25e"
+        },
+        "translations_menu.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_menu.json",
+          "sha256": "7cd62350a93010e7ce2089745b7868f907117a2b6fddd0f6a948e72d246bbe4d"
+        },
+        "translations_overhead.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_overhead.json",
+          "sha256": "c0f5c04e2232c5f5c75b0c420d552b9d3bd4ad4ab3965aeaf53056729eb8389f"
+        },
+        "translations_game_message.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_game_message.json",
+          "sha256": "e3f9419532ef94e57fd3b008d4bdf53adc64f53e1c702f077d3f078b1ea18163"
+        },
+        "translations_welcome.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_welcome.json",
+          "sha256": "7c4cef40a38bdd37cbd12f267bbe860382c73463e9bcc1d86e36a883b849687c"
+        },
+        "translations_settings.json": {
+          "url": "https://raw.githubusercontent.com/walterrezende12-tech/osrs-translate-translations/ab21f927205657a32deadc96bfe81a2cc4412876/pt-BR/translations_settings.json",
+          "sha256": "4bcff7c0424b4e7ed732c1520c3f8f3f5b0d042258979af34b375350107284e7"
+        }
+      }
+    }
+  }
 }
